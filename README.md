@@ -1,4 +1,4 @@
-🎮 Bloxd.io Advanced Custom HUD
+🎮 Bloxd.io pilot
 
 Created by Krishna Tyagi
 https://mekrishnatyagi.vercel.app/
