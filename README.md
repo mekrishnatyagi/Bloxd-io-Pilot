@@ -160,6 +160,20 @@ RequestAnimationFrame – Smooth animation rendering.
 KeyboardEvent / MouseEvent APIs – Input simulation and visualization.
 
 ------------------------------------------------------------------------------------------------------------------------------------------
+
+### 👨‍💻 Developer's Personal Experience
+
+I personally use Bloxd.io Pilot on temporary accounts rather than my main account.
+
+During my Gaming/testing, one of my temporary accounts got banned after clicking RESET. I simply switched to a new temporary account and continued playing.
+
+**My recommendation:** If you want to try Bloxd.io Pilot, use a temporary account instead of your main account.
+
+I don't recommend risking your personal account for a third-party customization tool.
+
+Use it at your own discretion.
+
+
 📦 Installation
 
 Open your browser.
