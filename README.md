@@ -214,7 +214,7 @@ If you want to improve the project, feel free to mail.
 👨‍💻 Developer
 
 Krishna Tyagi
-Creator and developer of Bloxd.io Advanced Custom HUD.
+Creator and developer of Bloxd.io pilot.
 🌐 Website: https://mekrishnatyagi.vercel.app/
 Built with ❤️ and JavaScript by Krishna Tyagi.
 ------------------------------------------------------------------------------------------------------------------------------------------
