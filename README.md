@@ -1,46 +1,179 @@
-------------------------------------------------------------------------------------------------------------------------------------
-WORK IN BOOKMARK 
-------------------------------------------------------------------------------------------------------------------------------------
-Controls & Keybinds
-Key	Function
-W	Move forward (HUD display)
-A	Move left (HUD display)
-S	Move backward (HUD display)
-D	Move right (HUD display)
-SPACE	Jump (HUD display)
-Q	Toggle LMB Auto Clicker
-E	Toggle LMB Hold
-R	Toggle RMB Auto Clicker
-F	Toggle RMB Hold
-↑	Toggle Auto-W
-←	Toggle Auto-A
-↓	Toggle Auto-S
-→	Toggle Auto-D
-0	Toggle Auto-Jump
-X	Reset HUD and reload page
-ALT + S	Save game controls
+🎮 Bloxd.io Advanced Custom HUD
 
-🖱️ HUD Interaction
-Action	Function
-ALT + Left Click + Drag	Move HUD
-ALT + Right Click + Drag	Resize HUD
-Mouse movement	3D HUD tilt effect
-ALT	Enter HUD interaction mode
+Created by Krishna Tyagi
+https://mekrishnatyagi.vercel.app/
 
-📊 HUD Features
-- 3D Keyboard Display – Real-time WASD and SPACE visualization.
-- Mouse Activity Monitor – LMB/RMB activity and CPS counter.
-- Live Graphs – Visualize key and mouse activity.
-- Auto Clicker – Automated LMB and RMB clicking.
-- Hold Mode – Maintains simulated mouse button presses.
-- Auto Movement – Repeated keyboard events for WASD.
-- Auto Jump – Repeated SPACE key events.
-- Particle Effects – Sparks, shockwaves and click animations.
-- Position Memory – Remembers HUD position and scale.
-- Control Backup – Saves game-related local storage settings.
-
-An advanced 3D interactive HUD for Bloxd.io featuring live input visualization, activity graphs, auto-clicking, hold controls, automated movement, and customizable positioning. 🚀
+A customizable, interactive gaming HUD for Bloxd.io, built entirely with JavaScript. This bookmarklet enhances the in-game experience with a 3D keyboard and mouse overlay, automatic input visualization, click tracking, custom health indicators, and configuration management.
 ------------------------------------------------------------------------------------------------------------------------------------------
-WORK IN BOOKMARK
+✨ Overview
+Bloxd.io Advanced Custom HUD is a browser-based JavaScript customization tool designed to improve gameplay visibility and provide a more personalized gaming interface.
+
+It creates a floating, interactive HUD directly on top of the game, displaying keyboard inputs, mouse activity, and health information through animated visual elements.
+
+The entire project runs through a JavaScript bookmarklet without requiring a separate application or installation.
 ------------------------------------------------------------------------------------------------------------------------------------------
-@mekrishnatyagi | https://mekrishnatyagi.vercel.app/
+🚀 Features
+
+1. Interactive 3D Gaming HUD
+Real-time WASD key visualization.
+Spacebar input tracking.
+Left Mouse Button (LMB) and Right Mouse Button (RMB) indicators.
+Animated 3D-style key effects.
+Glassmorphism-inspired interface.
+Dynamic lighting, shadows, and depth effects.
+Smooth animations and visual feedback.
+
+2. Automatic Input Visualization
+Detects keyboard inputs in real time.
+Highlights active movement keys.
+Tracks mouse button activity.
+Displays visual feedback whenever inputs are detected.
+Automatically resets manual input indicators when the browser loses focus.
+
+3. Auto Clicker System
+Separate LMB and RMB auto-click modes.
+Toggle-based activation.
+Visual indicators for active auto-click modes.
+CPS (Clicks Per Second) tracking.
+Automatic clicking intervals.
+
+4. Hold Click System
+Independent LMB and RMB hold modes.
+Toggle-based activation.
+Visual indicators for active hold states.
+Simulated mouse input events.
+
+5. HUD Customization
+Drag-and-drop HUD positioning.
+Right-click resizing.
+Adjustable HUD scaling.
+Automatic screen-corner positioning.
+Persistent position and scale settings.
+Responsive layout calculations.
+
+6. Advanced Visual Effects
+Animated particle effects.
+Shockwave animations.
+Mouse movement-based 3D tilt.
+Movement-based HUD rotation.
+Button press recoil animations.
+Dynamic visual feedback based on click activity.
+
+7. Custom Health Bar
+Pixel-art heart indicators.
+Automatic health bar detection.
+20-segment health visualization.
+Damage animations.
+Healing animations.
+Floating damage particles.
+Healing particle effects.
+Low-health panic animations.
+Automatic hiding when game menus are detected.
+
+8. Configuration Management
+The HUD includes four configuration controls:
+
+Control -	Function: 
+EXP -	Exports HUD configuration
+SAV	- Saves game control settings
+IMP	- Imports an existing configuration
+RST	- Resets session data while preserving selected saved settings
+
+Configuration features include:
+JSON-based configuration storage.
+Base64 configuration encoding.
+Clipboard export and import.
+Local storage persistence.
+Backup storage using window.name.
+HUD position and scale restoration.
+------------------------------------------------------------------------------------------------------------------------------------------
+⌨️ Keyboard Shortcuts
+
+Shortcut	-  Function
+W / A / S / D -	Movement visualization
+SPACE	- Jump visualization
+Q	- Toggle LMB auto-click
+E	- Toggle RMB auto-click
+R	- Toggle LMB hold
+F	- Toggle RMB hold
+↑	- Toggle automatic W input
+←	- Toggle automatic A input
+↓	- Toggle automatic S input
+→	- Toggle automatic D input
+SHIFT - Toggle automatic SPACE input
+------------------------------------------------------------------------------------------------------------------------------------------
+🖱️ Mouse Controls
+Left-click and drag: Move the HUD.
+Right-click: Enter HUD resizing mode.
+Right-click and drag: Adjust HUD size.
+Right-click release: Save the updated size and position.
+------------------------------------------------------------------------------------------------------------------------------------------
+🛠️ Technologies Used
+JavaScript (ES6+) – Core functionality and logic.
+HTML5 – Dynamic HUD structure.
+CSS3 – Styling, animations, transitions, and 3D effects.
+Canvas API – Particle effects and pixel-art health indicators.
+DOM API – Game interface interaction and element detection.
+Local Storage API – Persistent configuration storage.
+Session Storage API – Session data management.
+Clipboard API – Configuration export and import.
+RequestAnimationFrame – Smooth animation rendering.
+KeyboardEvent / MouseEvent APIs – Input simulation and visualization.
+------------------------------------------------------------------------------------------------------------------------------------------
+📦 Installation
+Open your browser.
+Navigate to Bloxd.io.
+Create a new browser bookmark.
+Edit the bookmark.
+Set its URL to the JavaScript bookmarklet code provided in this repository.
+Save the bookmark.
+Open Bloxd.io and click the bookmark to activate the HUD.
+------------------------------------------------------------------------------------------------------------------------------------------
+⚙️ How It Works
+The project consists of several independent systems working together:
+
+HUD Initialization: Dynamically creates the HUD interface and attaches it to the game page.
+Input Detection: Listens for keyboard and mouse events to update visual indicators.
+HUD Positioning: Calculates screen coordinates and maintains saved positioning.
+Animation Engine: Uses requestAnimationFrame() to render smooth 3D transformations and particle effects.
+Health Detection: Searches the game's DOM for potential health indicators and converts detected health values into pixel-art hearts.
+Configuration System: Saves, exports, imports, and restores user preferences.
+------------------------------------------------------------------------------------------------------------------------------------------
+🔒 Data & Privacy
+The script uses browser storage to maintain HUD settings and game-related configuration values.
+
+No external backend is required.
+No account system is included.
+Configuration exports are generated locally.
+The script does not intentionally transmit configuration data to an external server.
+------------------------------------------------------------------------------------------------------------------------------------------
+⚠️ Disclaimer
+This is an unofficial, community-developed customization project and is not affiliated with, endorsed by, or associated with Bloxd.io.
+
+Some functionality may be restricted by browser security policies or game updates.
+------------------------------------------------------------------------------------------------------------------------------------------
+🤝 Contributing
+Contributions, suggestions, and bug reports are welcome!
+
+If you want to improve the project, feel free to fork the repository and submit a pull request.
+------------------------------------------------------------------------------------------------------------------------------------------
+👨‍💻 Developer
+
+Krishna Tyagi
+Creator and developer of Bloxd.io Advanced Custom HUD.
+🌐 Website: https://mekrishnatyagi.vercel.app/
+Built with ❤️ and JavaScript by Krishna Tyagi.
+------------------------------------------------------------------------------------------------------------------------------------------
+© Copyright & Usage Restrictions
+
+Copyright © 2026 Krishna Tyagi. All rights reserved.
+
+This project and its source code are the intellectual property of their respective author.
+
+No permission is granted to copy, modify, redistribute, republish, or commercially exploit this code without prior written permission from the copyright holder.
+
+Viewing this repository does not grant permission to reuse its source code.
+------------------------------------------------------------------------------------------------------------------------------------------
+
+
+
