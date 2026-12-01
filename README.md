@@ -172,7 +172,7 @@ During my Gaming/testing, one of my temporary accounts got banned after clicking
 I don't recommend risking your personal account for a third-party customization tool.
 
 Use it at your own discretion.
-
+------------------------------------------------------------------------------------------------------------------------------------------
 
 📦 Installation
 
