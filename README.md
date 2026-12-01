@@ -155,7 +155,7 @@ Some functionality may be restricted by browser security policies or game update
 🤝 Contributing
 Contributions, suggestions, and bug reports are welcome!
 
-If you want to improve the project, feel free to fork the repository and submit a pull request.
+If you want to improve the project, feel free to mail.
 ------------------------------------------------------------------------------------------------------------------------------------------
 👨‍💻 Developer
 
