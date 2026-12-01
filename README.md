@@ -71,73 +71,127 @@ Low-health panic animations.
 Automatic hiding when game menus are detected.
 
 8. Configuration Management
+
 The HUD includes four configuration controls:
 
 Control -	Function: 
 EXP -	Exports HUD configuration
+
 SAV	- Saves game control settings
+
 IMP	- Imports an existing configuration
+
 RST	- Resets session data while preserving selected saved settings
 
+
 Configuration features include:
+
 JSON-based configuration storage.
+
 Base64 configuration encoding.
+
 Clipboard export and import.
+
 Local storage persistence.
+
 Backup storage using window.name.
+
 HUD position and scale restoration.
+
 ------------------------------------------------------------------------------------------------------------------------------------------
 ⌨️ Keyboard Shortcuts
 
 Shortcut	-  Function
+
 W / A / S / D -	Movement visualization
+
 SPACE	- Jump visualization
+
 Q	- Toggle LMB auto-click
+
 E	- Toggle RMB auto-click
+
 R	- Toggle LMB hold
+
 F	- Toggle RMB hold
+
 ↑	- Toggle automatic W input
+
 ←	- Toggle automatic A input
+
 ↓	- Toggle automatic S input
+
 →	- Toggle automatic D input
+
 SHIFT - Toggle automatic SPACE input
+
 ------------------------------------------------------------------------------------------------------------------------------------------
 🖱️ Mouse Controls
+
 Left-click and drag: Move the HUD.
+
 Right-click: Enter HUD resizing mode.
+
 Right-click and drag: Adjust HUD size.
+
 Right-click release: Save the updated size and position.
+
 ------------------------------------------------------------------------------------------------------------------------------------------
 🛠️ Technologies Used
+
 JavaScript (ES6+) – Core functionality and logic.
+
 HTML5 – Dynamic HUD structure.
+
 CSS3 – Styling, animations, transitions, and 3D effects.
+
 Canvas API – Particle effects and pixel-art health indicators.
+
 DOM API – Game interface interaction and element detection.
+
 Local Storage API – Persistent configuration storage.
+
 Session Storage API – Session data management.
+
 Clipboard API – Configuration export and import.
+
 RequestAnimationFrame – Smooth animation rendering.
+
 KeyboardEvent / MouseEvent APIs – Input simulation and visualization.
+
 ------------------------------------------------------------------------------------------------------------------------------------------
 📦 Installation
+
 Open your browser.
+
 Navigate to Bloxd.io.
+
 Create a new browser bookmark.
+
 Edit the bookmark.
+
 Set its URL to the JavaScript bookmarklet code provided in this repository.
+
 Save the bookmark.
+
 Open Bloxd.io and click the bookmark to activate the HUD.
+
 ------------------------------------------------------------------------------------------------------------------------------------------
 ⚙️ How It Works
 The project consists of several independent systems working together:
 
 HUD Initialization: Dynamically creates the HUD interface and attaches it to the game page.
+
 Input Detection: Listens for keyboard and mouse events to update visual indicators.
+
 HUD Positioning: Calculates screen coordinates and maintains saved positioning.
+
 Animation Engine: Uses requestAnimationFrame() to render smooth 3D transformations and particle effects.
+
 Health Detection: Searches the game's DOM for potential health indicators and converts detected health values into pixel-art hearts.
+
 Configuration System: Saves, exports, imports, and restores user preferences.
+
 ------------------------------------------------------------------------------------------------------------------------------------------
 🔒 Data & Privacy
 The script uses browser storage to maintain HUD settings and game-related configuration values.
