@@ -62,6 +62,7 @@ Dynamic visual feedback based on click activity.
 7. Custom Health Bar
 Pixel-art heart indicators.
 Automatic health bar detection.
+Health percentage. 
 20-segment health visualization.
 Damage animations.
 Healing animations.
@@ -70,7 +71,7 @@ Healing particle effects.
 Low-health panic animations.
 Automatic hiding when game menus are detected.
 
-8. Configuration Management
+9. Configuration Management
 
 The HUD includes four configuration controls:
 
